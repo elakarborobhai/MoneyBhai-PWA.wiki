@@ -1,10 +1,10 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here’s a clean, structured <strong>MoneyBhai-PWA Wiki</strong> — designed for your GitHub repository. It’s written in Markdown so you can copy it into your repo’s <code>wiki/</code> section or use it as a <code>docs/</code> folder. This wiki is tailored for private use, rapid development, and ethical design.</p>
+<!--StartFragment--><html><head></head><body><p>Here’s a clean, structured <strong>MoneyBhai Wiki</strong> — designed for your GitHub repository. It’s written in Markdown so you can copy it into your repo’s <code>wiki/</code> section or use it as a <code>docs/</code> folder. This wiki is tailored for private use, rapid development, and ethical design.</p>
 <hr>
-<h1>🧠 MoneyBhai-PWA Wiki</h1>
+<h1>🧠 MoneyBhai Wiki</h1>
 <h2>📘 Overview</h2>
-<p>MoneyBhai-PWA is a private, offline-first Progressive Web App that helps users track betting sessions, manage finances, and build healthier habits — with dignity, privacy, and control.</p>
+<p>MoneyBhai is a private, offline-first Progressive Web App that helps users track betting sessions, manage finances, and build healthier habits — with dignity, privacy, and control.</p>
 <hr>
 <h2>📁 Table of Contents</h2>
 <ol>
@@ -42,17 +42,15 @@ Education Library | Learn key concepts about betting and money
 <h2>📄 License</h2>
 <p>MIT License — see <code>LICENSE</code> file for details.</p>
 <hr>
-<p>Let me know if you want me to generate a live <code>docs/</code> folder with internal links, diagrams, or even a hosted wiki site. We can evolve this as the project grows.</p>
 </body></html><!--EndFragment-->
 </body>
-</html>Here’s a clean, structured **MoneyBhai-PWA Wiki** — designed for your GitHub repository. It’s written in Markdown so you can copy it into your repo’s `wiki/` section or use it as a `docs/` folder. This wiki is tailored for private use, rapid development, and ethical design.
 
 ---
 
-# 🧠 MoneyBhai-PWA Wiki
+# 🧠 MoneyBhai Wiki
 
 ## 📘 Overview
-MoneyBhai-PWA is a private, offline-first Progressive Web App that helps users track betting sessions, manage finances, and build healthier habits — with dignity, privacy, and control.
+MoneyBhai is a private, offline-first Progressive Web App that helps users track betting sessions, manage finances, and build healthier habits — with dignity, privacy, and control.
 
 ---
 
