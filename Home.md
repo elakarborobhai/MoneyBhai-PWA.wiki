@@ -163,5 +163,3 @@ MoneyBhai-PWA is a private, offline-first Progressive Web App that helps users t
 MIT License — see `LICENSE` file for details.
 
 ---
-
-Let me know if you want me to generate a live `docs/` folder with internal links, diagrams, or even a hosted wiki site. We can evolve this as the project grows.
